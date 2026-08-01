@@ -1,210 +1,381 @@
 ---
-import astroLogo from '../assets/astro.svg';
-import background from '../assets/background.svg';
+// src/components/Welcome.astro
+import logo from "../images/logo1.svg";
+import img1 from "../images/hero/img1.jpg";
+import img2 from "../images/hero/img2.jpg";
+import img3 from "../images/hero/img3.jpg";
+import img4 from "../images/hero/img4.jpg";
+import img5 from "../images/hero/img5.jpg";
+import img6 from "../images/hero/img6.jpg";
+import img7 from "../images/hero/img7.jpg";
+import img8 from "../images/hero/img8.jpg";
+import img9 from "../images/hero/img9.jpg";
+import heroVideo from "../images/hero/vid5.mp4";
 ---
 
-<div id="container">
-	<img id="background" src={background.src} alt="" fetchpriority="high" />
-	<main>
-		<section id="hero">
-			<a href="https://astro.build"
-				><img src={astroLogo.src} width="115" height="48" alt="Astro Homepage" /></a
-			>
-			<h1>
-				To get started, open the <code><pre>src/pages</pre></code> directory in your project.
-			</h1>
-			<section id="links">
-				<a class="button" href="https://docs.astro.build">Read our docs</a>
-				<a href="https://astro.build/chat"
-					>Join our Discord <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.14 96.36"
-						><path
-							fill="currentColor"
-							d="M107.7 8.07A105.15 105.15 0 0 0 81.47 0a72.06 72.06 0 0 0-3.36 6.83 97.68 97.68 0 0 0-29.11 0A72.37 72.37 0 0 0 45.64 0a105.89 105.89 0 0 0-26.25 8.09C2.79 32.65-1.71 56.6.54 80.21a105.73 105.73 0 0 0 32.17 16.15 77.7 77.7 0 0 0 6.89-11.11 68.42 68.42 0 0 1-10.85-5.18c.91-.66 1.8-1.34 2.66-2a75.57 75.57 0 0 0 64.32 0c.87.71 1.76 1.39 2.66 2a68.68 68.68 0 0 1-10.87 5.19 77 77 0 0 0 6.89 11.1 105.25 105.25 0 0 0 32.19-16.14c2.64-27.38-4.51-51.11-18.9-72.15ZM42.45 65.69C36.18 65.69 31 60 31 53s5-12.74 11.43-12.74S54 46 53.89 53s-5.05 12.69-11.44 12.69Zm42.24 0C78.41 65.69 73.25 60 73.25 53s5-12.74 11.44-12.74S96.23 46 96.12 53s-5.04 12.69-11.43 12.69Z"
-						></path></svg
-					>
-				</a>
-			</section>
-		</section>
-	</main>
-
-	<a href="https://astro.build/blog/astro-6-beta/" id="news" class="box">
-		<svg width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg"
-			><path
-				d="M24.667 12c1.333 1.414 2 3.192 2 5.334 0 4.62-4.934 5.7-7.334 12C18.444 28.567 18 27.456 18 26c0-4.642 6.667-7.053 6.667-14Zm-5.334-5.333c1.6 1.65 2.4 3.43 2.4 5.333 0 6.602-8.06 7.59-6.4 17.334C13.111 27.787 12 25.564 12 22.666c0-4.434 7.333-8 7.333-16Zm-6-5.333C15.111 3.555 16 5.556 16 7.333c0 8.333-11.333 10.962-5.333 22-3.488-.774-6-4-6-8 0-8.667 8.666-10 8.666-20Z"
-				fill="#111827"></path></svg
-		>
-		<h2>What's New in Astro 6.0?</h2>
-		<p>
-			Redesigned dev server, fonts, live collections, built-in CSP support, and more! Click to
-			explore Astro 6.0's new features.
-		</p>
-	</a>
+<div class="logo">
+	<img src={logo.src} alt="Logo" />
 </div>
 
+<section class="hero">
+	<div class="hero-inner">
+		<div class="hero-spotlight-gallery">
+			<div class="hero-spotlight-col">
+				<div class="hero-spotlight-item">
+					<img src={img1.src} alt="" />
+				</div>
+				<div class="hero-spotlight-item">
+					<img src={img2.src} alt="" />
+				</div>
+				<div class="hero-spotlight-item">
+					<img src={img3.src} alt="" />
+				</div>
+			</div>
+			<div class="hero-spotlight-col">
+				<div class="hero-spotlight-item">
+					<img src={img4.src} alt="" />
+				</div>
+				<div class="hero-spotlight-item">
+					<video src={heroVideo} autoplay loop muted playsinline
+					></video>
+				</div>
+				<div class="hero-spotlight-item">
+					<img src={img6.src} alt="" />
+				</div>
+			</div>
+			<div class="hero-spotlight-col">
+				<div class="hero-spotlight-item">
+					<img src={img7.src} alt="" />
+				</div>
+				<div class="hero-spotlight-item">
+					<img src={img8.src} alt="" />
+				</div>
+				<div class="hero-spotlight-item">
+					<img src={img9.src} alt="" />
+				</div>
+			</div>
+		</div>
+		<div class="hero-header">
+			<h3>
+				Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+				Deserunt, sapiente.
+			</h3>
+			<a href="#" class="btn">Book Now</a>
+		</div>
+		<div class="hero-footer">
+			<h5>Lorem ipsum dolor sit amet.</h5>
+		</div>
+	</div>
+	<div class="hero-overlay"></div>
+</section>
+
+<section class="studio">
+	<h1>Studio</h1>
+</section>
+
+<section class="connect">
+	<h1>Connect</h1>
+</section>
+
+<script>
+	import { imageConfig } from "astro:assets";
+	import gsap from "gsap";
+	import { ScrollTrigger } from "gsap/ScrollTrigger";
+	import { SplitText } from "gsap/SplitText";
+	import Lenis from "lenis";
+
+	gsap.registerPlugin(ScrollTrigger, SplitText);
+
+	const lenis = new Lenis();
+	lenis.on("scroll", ScrollTrigger.update);
+	gsap.ticker.add((time) => lenis.raf(time * 1000));
+	gsap.ticker.lagSmoothing(0);
+
+	const spotlightGallery = document.querySelector(".hero-spotlight-gallery");
+	const spotlightImages = document.querySelectorAll(
+		".hero-spotlight-item img",
+	);
+	const logo = document.querySelector(".logo");
+	const heroFooter = document.querySelector(".hero-footer");
+	const heroInner = document.querySelector(".hero-inner");
+	const heroOverlay = document.querySelector(".hero-overlay");
+	const heroButton = document.querySelector(".hero-header .btn");
+
+	const lerp = (from, to, t) => from + (to - from) * t;
+
+	const mapRange = (value, rangeStart, rangeEnd) =>
+		gsap.utils.clamp(0, 1, (value - rangeStart) / (rangeEnd - rangeStart));
+
+	const headlineSplit = SplitText.create(".hero-header h3", {
+		type: "words",
+		wordsClass: "word",
+	});
+
+	const headerFadeTargets = [...headlineSplit.words, heroButton];
+	gsap.set(headerFadeTargets, { opacity: 0 });
+
+	const headerFadeStep = (0.6 - 0.1) / headerFadeTargets.length;
+	const headerFadeDuration = headerFadeStep * 3;
+
+	const MOBILE_BREAKPOINT = 1000;
+
+	let logoStartScale = 6;
+	gsap.matchMedia().add(`(max-width : ${MOBILE_BREAKPOINT}px)`, () => {
+		logoStartScale = 2;
+		return () => (logoStartScale = 6);
+	});
+
+	ScrollTrigger.create({
+		trigger: ".hero",
+		start: "top top",
+		end: `+=${window.innerHeight * 4}px`,
+		pin: true,
+		pinSpacing: false,
+		onUpdate: (self) => {
+			const scrollProgress = self.progress;
+
+			const galleryProgress = mapRange(scrollProgress, 0, 0.75);
+			const galleryScale = lerp(1, 0.5, galleryProgress);
+			gsap.set(spotlightGallery, { scale: galleryScale });
+
+			const imageScale = lerp(1.25, 1, galleryProgress);
+			gsap.set(spotlightImages, { scale: imageScale });
+
+			const logoScale = lerp(logoStartScale, 1, galleryProgress);
+
+			const oneRem = parseFloat(
+				getComputedStyle(document.documentElement).fontSize,
+			);
+
+			const logoScaledHeight = logo.offsetHeight * logoScale;
+			const logoTravelDistance =
+				window.innerHeight - logoScaledHeight - oneRem * 4;
+
+			gsap.set(logo, {
+				scale: logoScale,
+				y: -logoTravelDistance * galleryProgress,
+			});
+
+			const footerProgress = mapRange(scrollProgress, 0.05, 0.25);
+			gsap.set(heroFooter, {
+				scale: lerp(1, 0.75, footerProgress),
+				filter: `blur(${lerp(0, 20, footerProgress)}px)`,
+				opacity: lerp(1, 0, footerProgress),
+			});
+
+			headerFadeTargets.forEach((target, index) => {
+				const targetStart = 0.1 + index * headerFadeStep;
+				const targetProgress = mapRange(
+					scrollProgress,
+					targetStart,
+					targetStart + headerFadeDuration,
+				);
+				gsap.set(target, { opacity: targetProgress });
+			});
+		},
+	});
+
+	ScrollTrigger.create({
+		trigger: ".studio",
+		start: "top bottom",
+		end: "top top",
+		scrub: true,
+		onUpdate: (self) => {
+			const exitProgress = self.progress;
+
+			gsap.set(heroInner, { y: `${-25 * exitProgress}%` });
+
+			gsap.set(heroOverlay, { opacity: exitProgress });
+		},
+	});
+</script>
+
 <style>
-	#background {
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+
+	img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	body {
+		font-family: Verdana, Geneva, Tahoma, sans-serif;
+	}
+
+	h1,
+	h3,
+	h5 {
+		font-weight: 500;
+		line-height: 1.25;
+		letter-spacing: -4%;
+	}
+
+	h1 {
+		font-size: clamp(2rem, 4vw, 6rem);
+	}
+
+	h3 {
+		font-size: clamp(1.5rem, 2.5vw, 3.5rem);
+	}
+
+	h5 {
+		font-size: clamp(1.25, 2vw, 2.75rem);
+	}
+
+	a.btn {
+		text-decoration: none;
+		color: #fff;
+		background-color: #659d34;
+		padding: 1rem 2rem;
+		border-radius: 0.25rem;
+		font-weight: 500;
+		width: max-content;
+		will-change: opacity;
+		opacity: 0;
+	}
+
+	section {
+		position: relative;
+		width: 100%;
+		height: 100svh;
+		overflow: hidden;
+	}
+
+	.studio,
+	.connect {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: center;
+		color: #fff;
+	}
+
+	.hero {
+		background-color: #0f0f0f;
+	}
+
+	.studio {
+		background-color: #58634a;
+	}
+
+	.connect {
+		background-color: #1c1f14;
+	}
+
+	.hero-spotlight-gallery {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%) scale(1);
+		width: calc(300% + 2rem);
+		height: calc(300svh + 2rem);
+		display: flex;
+		gap: 1rem;
+		will-change: transform;
+	}
+
+	.hero-spotlight-col {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		height: calc(300svh + 2rem);
+		gap: 1rem;
+	}
+
+	.hero-spotlight-col .hero-spotlight-item {
+		position: relative;
+		flex: 1;
+		overflow: hidden;
+	}
+
+	.hero-spotlight-col .hero-spotlight-item img {
+		position: relative;
+		transform: scale(1.25);
+		will-change: transform;
+	}
+
+	.logo {
 		position: fixed;
+		bottom: 2rem;
+		left: 2rem;
+		width: 6rem;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		transform: translateY(0px) scale(6);
+		transform-origin: bottom left;
+		will-change: transform;
+		z-index: 10;
+	}
+
+	.hero-inner {
+		position: relative;
+		width: 100%;
+		height: 100%;
+		will-change: transform;
+	}
+
+	.hero-overlay {
+		position: absolute;
 		top: 0;
 		left: 0;
 		width: 100%;
 		height: 100%;
-		z-index: -1;
-		filter: blur(100px);
+		background: #000;
+		opacity: 0;
+		will-change: opacity;
+		pointer-events: none;
 	}
 
-	#container {
-		font-family: Inter, Roboto, 'Helvetica Neue', 'Arial Nova', 'Nimbus Sans', Arial, sans-serif;
-		height: 100%;
-	}
-
-	main {
-		height: 100%;
-		display: flex;
-		justify-content: center;
-	}
-
-	#hero {
-		display: flex;
-		align-items: start;
-		flex-direction: column;
-		justify-content: center;
-		padding: 16px;
-	}
-
-	h1 {
-		font-size: 22px;
-		margin-top: 0.25em;
-	}
-
-	#links {
-		display: flex;
-		gap: 16px;
-	}
-
-	#links a {
-		display: flex;
-		align-items: center;
-		padding: 10px 12px;
-		color: #111827;
-		text-decoration: none;
-		transition: color 0.2s;
-	}
-
-	#links a:hover {
-		color: rgb(78, 80, 86);
-	}
-
-	#links a svg {
-		height: 1em;
-		margin-left: 8px;
-	}
-
-	#links a.button {
-		color: white;
-		background: linear-gradient(83.21deg, #3245ff 0%, #bc52ee 100%);
-		box-shadow:
-			inset 0 0 0 1px rgba(255, 255, 255, 0.12),
-			inset 0 -2px 0 rgba(0, 0, 0, 0.24);
-		border-radius: 10px;
-	}
-
-	#links a.button:hover {
-		color: rgb(230, 230, 230);
-		box-shadow: none;
-	}
-
-	pre {
-		font-family:
-			ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono',
-			monospace;
-		font-weight: normal;
-		background: linear-gradient(14deg, #d83333 0%, #f041ff 100%);
-		-webkit-background-clip: text;
-		-webkit-text-fill-color: transparent;
-		background-clip: text;
-		margin: 0;
-	}
-
-	h2 {
-		margin: 0 0 1em;
-		font-weight: normal;
-		color: #111827;
-		font-size: 20px;
-	}
-
-	p {
-		color: #4b5563;
-		font-size: 16px;
-		line-height: 24px;
-		letter-spacing: -0.006em;
-		margin: 0;
-	}
-
-	code {
-		display: inline-block;
-		background:
-			linear-gradient(66.77deg, #f3cddd 0%, #f5cee7 100%) padding-box,
-			linear-gradient(155deg, #d83333 0%, #f041ff 18%, #f5cee7 45%) border-box;
-		border-radius: 8px;
-		border: 1px solid transparent;
-		padding: 6px 8px;
-	}
-
-	.box {
-		padding: 16px;
-		background: rgba(255, 255, 255, 1);
-		border-radius: 16px;
-		border: 1px solid white;
-	}
-
-	#news {
+	.hero-header {
 		position: absolute;
-		bottom: 16px;
-		right: 16px;
-		max-width: 300px;
-		text-decoration: none;
-		transition: background 0.2s;
-		backdrop-filter: blur(50px);
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		text-align: center;
+		width: 45%;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 2rem;
+		color: #fff;
 	}
 
-	#news:hover {
-		background: rgba(255, 255, 255, 0.55);
+	.hero-footer {
+		position: absolute;
+		bottom: 2rem;
+		right: 2rem;
+		width: 200px;
+		color: #fff;
+		will-change: transform, filter, opacity;
 	}
 
-	@media screen and (max-height: 368px) {
-		#news {
-			display: none;
-		}
+	.studio {
+		margin-top: 300svh;
 	}
 
-	@media screen and (max-width: 768px) {
-		#container {
-			display: flex;
-			flex-direction: column;
+	@media (max-width: 1000px) {
+		.logo {
+			transform: translateY(0px) scale(2);
 		}
 
-		#hero {
-			display: block;
-			padding-top: 10%;
+		.hero-header {
+			width: 100%;
+			padding: 2rem;
 		}
 
-		#links {
-			flex-wrap: wrap;
-		}
-
-		#links a.button {
-			padding: 14px 18px;
-		}
-
-		#news {
-			right: 16px;
-			left: 16px;
-			bottom: 2.5rem;
-			max-width: 100%;
-		}
-
-		h1 {
-			line-height: 1.5;
+		.hero-footer {
+			width: 200px;
+			right: unset;
+			left: 50%;
+			bottom: 20svh;
+			text-align: center;
+			transform: translateX(-50%);
 		}
 	}
 </style>
