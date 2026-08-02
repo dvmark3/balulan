@@ -119,10 +119,10 @@ import heroVideo from "../images/hero/vid5.mp4";
 
 	const MOBILE_BREAKPOINT = 1000;
 
-	let logoStartScale = 6;
+	let logoEndScale = 1 / 6; // final scale factor, was logoStartScale = 6
 	gsap.matchMedia().add(`(max-width : ${MOBILE_BREAKPOINT}px)`, () => {
-		logoStartScale = 2;
-		return () => (logoStartScale = 6);
+		logoEndScale = 1 / 2; // was 2
+		return () => (logoEndScale = 1 / 6);
 	});
 
 	ScrollTrigger.create({
@@ -141,7 +141,7 @@ import heroVideo from "../images/hero/vid5.mp4";
 			const imageScale = lerp(1.25, 1, galleryProgress);
 			gsap.set(spotlightImages, { scale: imageScale });
 
-			const logoScale = lerp(logoStartScale, 1, galleryProgress);
+			const logoScale = lerp(1, logoEndScale, galleryProgress); // was lerp(logoStartScale, 1, galleryProgress)
 
 			const oneRem = parseFloat(
 				getComputedStyle(document.documentElement).fontSize,
@@ -303,11 +303,11 @@ import heroVideo from "../images/hero/vid5.mp4";
 		position: fixed;
 		bottom: 2rem;
 		left: 2rem;
-		width: 6rem;
+		width: 36rem; /* was 6rem — this is now the "zoomed in" native size */
 		display: flex;
 		justify-content: center;
 		align-items: center;
-		transform: translateY(0px) scale(6);
+		transform: translateY(0px) scale(1); /* start at native res, not scale(6) */
 		transform-origin: bottom left;
 		will-change: transform;
 		z-index: 10;
@@ -361,7 +361,8 @@ import heroVideo from "../images/hero/vid5.mp4";
 
 	@media (max-width: 1000px) {
 		.logo {
-			transform: translateY(0px) scale(2);
+			width: 12rem;
+			transform: translateY(0px) scale(1);
 		}
 
 		.hero-header {
