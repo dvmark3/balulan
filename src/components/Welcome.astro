@@ -1,4 +1,5 @@
 ---
+import { Picture } from "astro:assets";
 import logo from "../images/logo1.svg";
 import img1 from "../images/hero/img1.jpg";
 import img2 from "../images/hero/img2.jpg";
@@ -13,7 +14,7 @@ import heroVideo from "../images/hero/vid5.mp4";
 ---
 
 <div class="logo" aria-label="Balulan Beach Resort">
-	<img src={logo.src} alt="Balulan" />
+	<img src={logo.src} alt="Balulan" width="230" height="60" />
 </div>
 
 <main>
@@ -28,18 +29,50 @@ import heroVideo from "../images/hero/vid5.mp4";
 			<div class="hero-spotlight-gallery" aria-hidden="true">
 				<div class="hero-spotlight-col">
 					<div class="hero-spotlight-item">
-						<img src={img1.src} alt="" />
+						<Picture
+							src={img1}
+							alt=""
+							widths={[640, 960, 1280]}
+							sizes="100vw"
+							formats={["avif", "webp"]}
+							loading="lazy"
+							decoding="async"
+						/>
 					</div>
 					<div class="hero-spotlight-item">
-						<img src={img2.src} alt="" />
+						<Picture
+							src={img2}
+							alt=""
+							widths={[640, 960, 1280]}
+							sizes="100vw"
+							formats={["avif", "webp"]}
+							loading="lazy"
+							decoding="async"
+						/>
 					</div>
 					<div class="hero-spotlight-item">
-						<img src={img3.src} alt="" />
+						<Picture
+							src={img3}
+							alt=""
+							widths={[640, 960, 1280]}
+							sizes="100vw"
+							formats={["avif", "webp"]}
+							loading="lazy"
+							decoding="async"
+						/>
 					</div>
 				</div>
 				<div class="hero-spotlight-col">
 					<div class="hero-spotlight-item">
-						<img src={img4.src} alt="" />
+						<Picture
+							src={img4}
+							alt=""
+							widths={[640, 960, 1280]}
+							sizes="100vw"
+							formats={["avif", "webp"]}
+							loading="lazy"
+							decoding="async"
+						/>
 					</div>
 					<div class="hero-spotlight-item">
 						<video
@@ -51,18 +84,50 @@ import heroVideo from "../images/hero/vid5.mp4";
 						></video>
 					</div>
 					<div class="hero-spotlight-item">
-						<img src={img6.src} alt="" />
+						<Picture
+							src={img6}
+							alt=""
+							widths={[640, 960, 1280]}
+							sizes="100vw"
+							formats={["avif", "webp"]}
+							loading="lazy"
+							decoding="async"
+						/>
 					</div>
 				</div>
 				<div class="hero-spotlight-col">
 					<div class="hero-spotlight-item">
-						<img src={img7.src} alt="" />
+						<Picture
+							src={img7}
+							alt=""
+							widths={[640, 960, 1280]}
+							sizes="100vw"
+							formats={["avif", "webp"]}
+							loading="lazy"
+							decoding="async"
+						/>
 					</div>
 					<div class="hero-spotlight-item">
-						<img src={img8.src} alt="" />
+						<Picture
+							src={img8}
+							alt=""
+							widths={[640, 960, 1280]}
+							sizes="100vw"
+							formats={["avif", "webp"]}
+							loading="lazy"
+							decoding="async"
+						/>
 					</div>
 					<div class="hero-spotlight-item">
-						<img src={img9.src} alt="" />
+						<Picture
+							src={img9}
+							alt=""
+							widths={[640, 960, 1280]}
+							sizes="100vw"
+							formats={["avif", "webp"]}
+							loading="lazy"
+							decoding="async"
+						/>
 					</div>
 				</div>
 			</div>
@@ -109,10 +174,14 @@ import heroVideo from "../images/hero/vid5.mp4";
 						href="#connect"
 						aria-label="Ask about a shaded cottage"
 					>
-						<img
-							src={img5.src}
+						<Picture
+							src={img5}
 							alt="Thatched beach huts beneath the palms"
+							widths={[320, 480, 640]}
+							sizes="(min-width: 760px) 25vw, 100vw"
+							formats={["avif", "webp"]}
 							loading="lazy"
+							decoding="async"
 						/>
 						<span class="image-index">01 / SHADE &amp; SPACE</span>
 					</a>
@@ -137,10 +206,14 @@ import heroVideo from "../images/hero/vid5.mp4";
 						href="#connect"
 						aria-label="Ask about gatherings at Balulan"
 					>
-						<img
-							src={img3.src}
+						<Picture
+							src={img3}
 							alt="Open-air Rosalinda Hall beside the sea"
+							widths={[320, 480, 640]}
+							sizes="(min-width: 760px) 25vw, 100vw"
+							formats={["avif", "webp"]}
 							loading="lazy"
+							decoding="async"
 						/>
 						<span class="image-index">02 / GATHER TOGETHER</span>
 					</a>
@@ -165,10 +238,14 @@ import heroVideo from "../images/hero/vid5.mp4";
 						href="#connect"
 						aria-label="Ask about waterside activities"
 					>
-						<img
-							src={img1.src}
+						<Picture
+							src={img1}
 							alt="Kayaks ready beside the shoreline"
+							widths={[320, 480, 640]}
+							sizes="(min-width: 760px) 25vw, 100vw"
+							formats={["avif", "webp"]}
 							loading="lazy"
+							decoding="async"
 						/>
 						<span class="image-index">03 / OUT ON THE WATER</span>
 					</a>
@@ -192,10 +269,14 @@ import heroVideo from "../images/hero/vid5.mp4";
 
 	<section class="connect" id="connect" aria-labelledby="connect-title">
 		<div class="connect-photo">
-			<img
-				src={img6.src}
+			<Picture
+				src={img6}
 				alt="A wide stretch of Balulan's shoreline at low tide"
+				widths={[320, 480, 640, 960]}
+				sizes="(min-width: 760px) 50vw, 100vw"
+				formats={["avif", "webp"]}
 				loading="lazy"
+				decoding="async"
 			/>
 			<div class="connect-photo-caption">
 				<span>TAKE YOUR TIME</span>
